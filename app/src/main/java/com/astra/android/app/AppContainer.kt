@@ -1,5 +1,6 @@
 package com.astra.android.app
 
+import com.astra.android.core.ai.GeminiClient
 import android.content.Context
 import com.astra.android.core.database.AstraDatabase
 import com.astra.android.core.network.ConnectivityObserver
@@ -21,6 +22,7 @@ class AppContainer(context: Context) {
 
     val connectivityObserver: ConnectivityObserver = NetworkMonitor(context)
     val permissionManager = PermissionManager(context)
+val geminiClient = GeminiClient()
 
     val providerRepository = AiProviderRepository(database.providerDao())
     val settingsRepository = SettingsRepository(database.settingDao())
