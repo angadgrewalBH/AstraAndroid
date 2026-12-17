@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. The Compose theme is applied in code;
+         this provides the pre-Compose window background to avoid a white flash. -->
+    <style name="Theme.AstraAndroid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background_deep</item>
+        <item name="android:statusBarColor">@color/background_deep</item>
+        <item name="android:navigationBarColor">@color/background_deep</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

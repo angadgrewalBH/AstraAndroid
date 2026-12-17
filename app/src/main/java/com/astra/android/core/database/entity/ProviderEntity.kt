@@ -1,0 +1,18 @@
+package com.astra.android.core.database.entity
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+/**
+ * A persisted AI provider configuration row.
+ */
+@Entity(tableName = "providers")
+data class ProviderEntity(
+    @PrimaryKey val id: String,
+    val name: String,
+    val type: String,
+    val baseUrl: String,
+    val apiKey: String,
+    val enabled: Boolean = false,
+    val createdAt: Long = System.currentTimeMillis()
+)
