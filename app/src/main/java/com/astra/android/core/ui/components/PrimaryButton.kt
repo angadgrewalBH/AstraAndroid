@@ -1,5 +1,7 @@
 package com.astra.android.core.ui.components
 
+import androidx.compose.ui.unit.dp
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
